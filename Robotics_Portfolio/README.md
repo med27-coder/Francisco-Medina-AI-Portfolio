@@ -1,7 +1,7 @@
 # **Raspberry Pi Car 5 – Robotics Portfolio**
 
 Hello! My name is **Francisco Medina**, and I am currently a student in the 
-**Artificial Intelligence & Robotics (ITAI 2374)** program. My academic focus 
+**Artificial Intelligence & Robotics (ITAI 1370)** program. My academic focus 
 centers on how intelligent systems perceive and interact with the physical world 
 through **sensors, actuators, embedded computing, and autonomous control**.
 

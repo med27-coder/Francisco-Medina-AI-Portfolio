@@ -1,5 +1,36 @@
 # Francisco Medina — Applied AI Portfolio
 
+[![GitHub](https://img.shields.io/badge/GitHub-med27--coder-181717?style=flat&logo=github&logoColor=white)](https://github.com/med27-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco_Medina-0A66C2?style=flat)](https://www.linkedin.com/in/francisco-medina-9b015b380/)
+![Program](https://img.shields.io/badge/Program-Applied_AI_%26_Robotics-blueviolet?style=flat)
+[![Capstone](https://img.shields.io/badge/Capstone-EverFlavor_AI-E0A526?style=flat)](./Capstone_ITAI2277/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://everflavor-ai-kitchen.streamlit.app/)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/framework-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/framework-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/library-scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/library-pandas-150458?style=flat&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/library-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/model-YOLOv8-blueviolet?style=flat)
+![CLIP/BLIP](https://img.shields.io/badge/model-CLIP_%2F_BLIP-0F766E?style=flat)
+![Transformers](https://img.shields.io/badge/library-Hugging_Face_Transformers-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/framework-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/framework-LangGraph-2F6F4F?style=flat)
+![CrewAI](https://img.shields.io/badge/framework-CrewAI-4B0082?style=flat)
+![Ollama](https://img.shields.io/badge/LLM-Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![Multi-Agent Systems](https://img.shields.io/badge/topic-Multi--Agent_Systems-6C63FF?style=flat)
+![AI Safety](https://img.shields.io/badge/topic-AI_Safety_%26_Red_Teaming-B5532A?style=flat)
+![Diffusion Models](https://img.shields.io/badge/topic-Diffusion_Models-9cf?style=flat)
+![GANs](https://img.shields.io/badge/topic-GANs-ff69b4?style=flat)
+![Reinforcement Learning](https://img.shields.io/badge/topic-Reinforcement_Learning-orange?style=flat)
+![pytest](https://img.shields.io/badge/testing-pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Jupyter](https://img.shields.io/badge/tool-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/tool-Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/hardware-Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+
+---
+
 ## About Me
 
 I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
@@ -173,7 +204,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ## Additional Portfolios
 
-### Robotics — Raspberry Pi Car 5
+### Robotics — ITAI 1370 · Raspberry Pi Car 5
 
 Development notes and project presentations covering the Raspberry Pi Car 5 and Robot HAT.
 
