@@ -62,7 +62,7 @@
 ### Agents and models
 
 | Resource | Used for |
-|---|---|
+| --- | --- |
 | [CrewAI documentation](https://docs.crewai.com) | Multi-agent workflow (Nutritionist → Chef → Sourcing) |
 | [Ollama](https://ollama.com) | Running local language models (llama3.2, granite4.1:3b) |
 | [scikit-learn](https://scikit-learn.org/stable/) | Cuisine, nutrition and origin models |
@@ -71,7 +71,7 @@
 ### App, testing and deployment
 
 | Resource | Used for |
-|---|---|
+| --- | --- |
 | [Streamlit docs](https://docs.streamlit.io) | The *EverFlavor Kitchen* web app |
 | [Streamlit Community Cloud](https://streamlit.io/cloud) | Free hosting of the live app |
 | [pytest](https://docs.pytest.org) | 1,095 automated tests |
@@ -81,7 +81,7 @@
 ### Data sources
 
 | Resource | Used for |
-|---|---|
+| --- | --- |
 | [USDA FoodData Central](https://fdc.nal.usda.gov/) | Official ingredient calories and nutrients |
 | [Open Food Facts](https://world.openfoodfacts.org) | Packaged products and allergens |
 | [Food.com Recipes (Kaggle)](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions) | Main recipe dataset |

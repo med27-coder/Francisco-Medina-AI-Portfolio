@@ -34,5 +34,5 @@ Open `L05_Francisco_Medina_ITAI2376.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L05_Francisco_Medina_ITAI2376.ipynb` | Full RNN / Transformer / ViT comparison notebook |

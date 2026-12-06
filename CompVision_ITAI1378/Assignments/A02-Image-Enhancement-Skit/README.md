@@ -9,7 +9,7 @@ Demonstrate understanding of core image processing techniques — histogram equa
 Written as a fantasy quest skit with four characters (Sir Pixelot, Lady Histogra, Scout Sharpeye, Professor Smoothington) who solve visual problems in "The Land of Image Enhancement." Each scene maps directly to a real technique:
 
 | Scene | Problem | Technique |
-|---|---|---|
+| --- | --- | --- |
 | The Darkened Map | Low contrast | Histogram Equalization |
 | The Blurry Clue | Weak edges | Sharpening (high-pass filter) |
 | The Noisy Bridge | Random noise | Smoothing (Gaussian blur) |
@@ -26,5 +26,5 @@ Image enhancement does not create new information — it improves visibility of 
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `A02_FranciscoMedina_ITAI1378.pdf` | Full creative skit with before/after image examples |

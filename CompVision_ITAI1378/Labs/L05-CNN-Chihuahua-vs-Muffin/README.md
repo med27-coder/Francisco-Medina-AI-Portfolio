@@ -23,6 +23,6 @@ Open `L05_Medina_Francisco_ITAI1378.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L05_Medina_Francisco_ITAI1378.ipynb` | Full CNN lab notebook |
 | `Lab05_CNN_Journal_FranciscoMedina_ITAI1378.docx` | Reflective journal on the CNN workshop |

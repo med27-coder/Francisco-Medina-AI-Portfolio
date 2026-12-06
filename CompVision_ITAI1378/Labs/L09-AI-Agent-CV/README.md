@@ -23,5 +23,5 @@ Open `Module_09_Lab_AI_Agents_FranciscoMedina_ITAI1378.ipynb` in [Google Colab](
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Module_09_Lab_AI_Agents_FranciscoMedina_ITAI1378.ipynb` | Full AI agent lab notebook |

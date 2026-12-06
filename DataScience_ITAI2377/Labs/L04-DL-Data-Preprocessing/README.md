@@ -25,6 +25,6 @@ Open `Lab_04_DL_Preprocessing_FM_ITAI2377.ipynb` in [Google Colab](https://colab
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Lab_04_DL_Preprocessing_FM_ITAI2377.ipynb` | Full preprocessing notebook |
 | `L04_Journal_FranciscoMedina_ITAI2377.pdf` | Reflective journal |

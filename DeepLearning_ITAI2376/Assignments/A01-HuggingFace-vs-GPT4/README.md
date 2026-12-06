@@ -14,7 +14,7 @@ Research paper analyzing both platforms across five key dimensions: background a
 ## Results
 
 | Dimension | HuggingFace Transformers | OpenAI GPT-4 API |
-|---|---|---|
+| --- | --- | --- |
 | Access | Open-source; download model weights | Cloud API; no weight access |
 | Customization | Full fine-tuning, architecture modification | Limited fine-tuning only |
 | Privacy | On-premise deployment possible | All data processed on OpenAI servers |
@@ -28,5 +28,5 @@ Neither platform is universally better — the choice depends entirely on the us
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `A01a_Team02_ITAI2376.docx` | Full comparative analysis paper |

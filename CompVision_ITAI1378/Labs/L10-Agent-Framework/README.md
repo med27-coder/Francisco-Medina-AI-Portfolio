@@ -23,5 +23,5 @@ Open `L10_Medina_Francisco_ITAI1378.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L10_Medina_Francisco_ITAI1378.ipynb` | Full agent framework notebook |

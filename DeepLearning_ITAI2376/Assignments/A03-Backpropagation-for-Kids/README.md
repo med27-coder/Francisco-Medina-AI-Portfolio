@@ -25,5 +25,5 @@ The baking analogy was the most effective teaching tool — "sending the blame b
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `A03_team02_franciscomedina_ITAI2376.pdf` | Full 11-slide presentation deck |

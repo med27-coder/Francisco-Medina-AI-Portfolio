@@ -25,6 +25,6 @@ Open `L05_Notebook_FranciscoMedina_ITAI2377.ipynb` in [Google Colab](https://col
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L05_Notebook_FranciscoMedina_ITAI2377.ipynb` | Full GenAI preprocessing notebook |
 | `L05_Journal_FranciscoMedina_ITAI2377.pdf` | Reflective journal |

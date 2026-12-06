@@ -23,5 +23,5 @@ The same CNN architecture used for basic image classification is the engine behi
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L01_FranciscoMedina_ITAI1378.pdf` | Full written essay |

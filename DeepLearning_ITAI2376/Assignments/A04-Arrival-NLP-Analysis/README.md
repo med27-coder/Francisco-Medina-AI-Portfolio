@@ -12,7 +12,7 @@ Use the film *Arrival* (2016) as a lens for examining real, unsolved challenges 
 Research paper and presentation analyzing the Heptapod language system through a computational linguistics lens. Each structural property of Heptapod maps to a specific NLP challenge:
 
 | Heptapod Feature | NLP Parallel |
-|---|---|
+| --- | --- |
 | Non-linear, holistic glyphs (no tokens) | Failure of sequential tokenization assumptions |
 | No shared vocabulary or culture | Zero-shot / few-shot grounding problem |
 | Symbol–reality alignment via gesture | Multimodal alignment (CLIP-style contrastive learning) |
@@ -30,6 +30,6 @@ The most important insight: Louise doesn't translate, she *communicates* — tes
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `A04_Team02_ITAI2376.docx` | Full research paper |
 | `A04_Team02_ITAI2376.pptx` | Presentation deck |

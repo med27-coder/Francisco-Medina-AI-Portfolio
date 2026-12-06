@@ -23,5 +23,5 @@ Open `L08_Medina_Francisco_ITAI1378.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L08_Medina_Francisco_ITAI1378.ipynb` | Full VLM lab notebook |

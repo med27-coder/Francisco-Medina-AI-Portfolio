@@ -37,5 +37,5 @@ Python · Google Gemini API (`google-generativeai`) · Google Colab (Secrets for
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Mod04_FranciscoMedina_ITAI2373.ipynb` | Full prompt engineering assignment notebook |

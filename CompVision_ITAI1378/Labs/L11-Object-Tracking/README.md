@@ -23,5 +23,5 @@ Open `L11_Medina_Francisco_ITAI1378.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L11_Medina_Francisco_ITAI1378.ipynb` | Full tracking and zone analytics notebook |

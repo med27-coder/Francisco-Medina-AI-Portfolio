@@ -9,6 +9,7 @@ Moved from whole-image classification to object detection — locating and label
 Object detection is fundamentally harder than classification: the model must answer "what AND where?" simultaneously. IoU (Intersection over Union) is the key metric — it measures bounding box overlap in a single number between 0 and 1. A critical debugging lesson: the COCO and VOC label numbering systems are incompatible, which silently drove precision and recall to zero until the bug was found and the comparison logic was removed.
 
 **Key results:**
+
 - Baseline (IoU=0.50, conf=0.50): Precision 55.61%, Recall 70.32%
 - Lenient threshold (IoU=0.30): Recall jumped to 91.80%
 - Strict threshold (IoU=0.70): Recall dropped to 65.57%, Precision to 40.40%
@@ -28,6 +29,6 @@ Open `Lab_06_Notebook_FranciscoMedina_ITAI1378.ipynb` in [Google Colab](https://
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Lab_06_Notebook_FranciscoMedina_ITAI1378.ipynb` | Full object detection notebook |
 | `Lab_06_Journal_FranciscoMedina_ITAI1378.pdf` | 13-page lab journal with full analysis and reflection |

@@ -28,7 +28,7 @@ Open `L08_Francisco_Medina_ITAI2376.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L08_Francisco_Medina_ITAI2376.ipynb` | Full diffusion model notebook |
 | `L08_Report_Francisco_Medina_ITAI2376.docx` | Written analysis report |
 

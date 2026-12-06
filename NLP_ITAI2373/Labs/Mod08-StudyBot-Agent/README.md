@@ -25,5 +25,5 @@ Python · LangChain · LangGraph · Ollama (Llama 3.2) · `langchain-ollama` · 
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Mod08_StudyBot_FranciscoMedina_ITAI2373.ipynb` | Full StudyBot agent notebook |

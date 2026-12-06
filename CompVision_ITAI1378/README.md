@@ -16,7 +16,7 @@ I am an Applied AI student at Houston Community College building expertise in co
 ## Labs
 
 | Lab | Topic | Files |
-|---|---|---|
+| --- | --- | --- |
 | [L02](./Labs/L02-Image-Processing/) | Image Processing Fundamentals | Notebook + Journal |
 | [L03](./Labs/L03-Classical-ML-Vision/) | Classical ML for Vision | Notebook + GitHub Setup |
 | [L04](./Labs/L04-Neural-Network-Workshop/) | Neural Network Workshop | Reflective Journal |
@@ -30,7 +30,7 @@ I am an Applied AI student at Houston Community College building expertise in co
 ## Assignments
 
 | Assignment | Topic | Files |
-|---|---|---|
+| --- | --- | --- |
 | [A01](./Assignments/A01-Real-World-CV-Essay/) | Real-World Applications of Computer Vision | Essay PDF |
 | [A02](./Assignments/A02-Image-Enhancement-Skit/) | The Land of Image Enhancement | Creative skit PDF |
 
@@ -38,6 +38,6 @@ I am an Applied AI student at Houston Community College building expertise in co
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

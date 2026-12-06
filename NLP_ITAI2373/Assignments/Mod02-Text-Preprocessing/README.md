@@ -33,5 +33,5 @@ Open `Mod02_FranciscoMedina_ITAI2373.ipynb` in [Google Colab](https://colab.rese
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Mod02_FranciscoMedina_ITAI2373.ipynb` | Full text preprocessing assignment notebook |

@@ -23,5 +23,5 @@ Open `L03_A_Francisco_Medina_ITAI1378.ipynb` in [Google Colab](https://colab.res
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L03_A_Francisco_Medina_ITAI1378.ipynb` | Classical ML vision notebook |

@@ -1,11 +1,11 @@
 # **Raspberry Pi Car 5 – Robotics Portfolio**
 
-Hello! My name is **Francisco Medina**, and I am currently a student in the 
-**Artificial Intelligence & Robotics (ITAI 1370)** program. My academic focus 
-centers on how intelligent systems perceive and interact with the physical world 
+Hello! My name is **Francisco Medina**, and I am currently a student in the
+**Artificial Intelligence & Robotics (ITAI 1370)** program. My academic focus
+centers on how intelligent systems perceive and interact with the physical world
 through **sensors, actuators, embedded computing, and autonomous control**.
 
-This repository documents my complete development process for the **Raspberry Pi Car 5**, 
+This repository documents my complete development process for the **Raspberry Pi Car 5**,
 a hands‑on robotics project designed to strengthen my skills in:
 
 - **Python programming**
@@ -24,8 +24,8 @@ It includes:
 - **Module‑by‑module documentation**, including experiments, testing scripts, and results
 - **Final project development**, lessons learned, and planned future improvements
 
-The goal of this project is to demonstrate the complete lifecycle of building and 
-programming a functional robot—from initial hardware setup, to movement and sensor testing, 
+The goal of this project is to demonstrate the complete lifecycle of building and
+programming a functional robot—from initial hardware setup, to movement and sensor testing,
 to more advanced features such as:
 
 - **Camera streaming and control**

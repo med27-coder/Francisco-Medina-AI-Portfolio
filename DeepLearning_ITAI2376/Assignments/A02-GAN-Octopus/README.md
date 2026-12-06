@@ -25,6 +25,6 @@ Compared GANs to CNNs, RNNs, and Transformers — all share layered architecture
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `A02_Team2_ITAI2376.pdf` | Full 10-slide presentation deck |
 | `A02_Team2_Reflection_ITAI2376.docx` | Written reflection comparing GAN to other NN types |

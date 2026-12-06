@@ -19,5 +19,5 @@ Python · PyTorch (`nn.Module`, `Linear`, `ReLU`, `Softmax`, `CrossEntropyLoss`,
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L04_Francisco_Medina_ITAI1378.pdf` | Full reflective journal on the NN workshop |

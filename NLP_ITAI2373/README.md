@@ -16,13 +16,13 @@ Language is the hardest thing to teach a machine — not because words are compl
 ## Labs
 
 | Lab | Topic | Files |
-|---|---|---|
+| --- | --- | --- |
 | [Mod08](./Labs/Mod08-StudyBot-Agent/) | StudyBot — Intelligent Agent with Tools, Reasoning & Memory | Notebook |
 
 ## Assignments
 
 | Assignment | Topic | Files |
-|---|---|---|
+| --- | --- | --- |
 | [Mod02](./Assignments/Mod02-Text-Preprocessing/) | Text Preprocessing — Cleaning, TF-IDF & Word Embeddings | Notebook |
 | [Mod04](./Assignments/Mod04-Prompt-Engineering-PRD/) | Prompt Engineering → Product Requirement Document | Notebook |
 | [MD13](./Assignments/MD13-Privacy-AI-Surveillance/) | Privacy Concerns with AI Surveillance | Essay PDF |
@@ -31,6 +31,6 @@ Language is the hardest thing to teach a machine — not because words are compl
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

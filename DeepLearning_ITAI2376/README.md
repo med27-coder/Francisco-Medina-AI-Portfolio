@@ -16,7 +16,7 @@ I am an Applied AI student at Houston Community College working toward a career 
 ## Labs
 
 | Lab | Topic | Key Technologies |
-|---|---|---|
+| --- | --- | --- |
 | [Module 02](./Labs/Module02-Neural-Network-Foundations/) | Neural Network Foundations | PyTorch · TensorFlow · Backprop from scratch |
 | [Module 03](./Labs/Module03-CNN-Puppy-or-Bagel/) | CNN — Puppy or Bagel | TensorFlow/Keras · Conv2D · MaxPool |
 | [L05](./Labs/L05-RNNs-Transformers-ViT/) | RNNs vs Transformers vs ViT | HuggingFace · BERT · Vision Transformer |
@@ -26,7 +26,7 @@ I am an Applied AI student at Houston Community College working toward a career 
 ## Assignments
 
 | Assignment | Topic | Format |
-|---|---|---|
+| --- | --- | --- |
 | [A01](./Assignments/A01-HuggingFace-vs-GPT4/) | HuggingFace Transformers vs OpenAI GPT-4 API | Research paper |
 | [A02](./Assignments/A02-GAN-Octopus/) | Neural Network Zoo — GANs (The GAN Octopus) | Presentation + reflection |
 | [A03](./Assignments/A03-Backpropagation-for-Kids/) | Backpropagation for Kids | Group presentation |
@@ -36,6 +36,6 @@ I am an Applied AI student at Houston Community College working toward a career 
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

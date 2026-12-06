@@ -23,6 +23,6 @@ Open `L02_Medina_Francisco_ITAI1378.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L02_Medina_Francisco_ITAI1378.ipynb` | Full image processing notebook |
 | `J02_Medina_Francisco_ITAI1378.pdf` | Written reflection on image processing concepts |

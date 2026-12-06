@@ -8,7 +8,7 @@
 We collected, cleaned and explored the data EverFlavor needs: recipes, nutrition, packaged products and store locations. Every nutrition claim is grounded in public, verifiable sources, never in model-generated knowledge.
 
 | Source | Use |
-|---|---|
+| --- | --- |
 | USDA FoodData Central | Official calories and nutrients per ingredient |
 | Open Food Facts | Packaged and specialty products with allergens |
 | Food.com (Kaggle) | Primary recipe dataset: ingredients, steps, calories, tags |
@@ -38,5 +38,5 @@ Data work was the foundation of the whole project. A safety filter is only as go
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Phase_02_EverGlow_ITAI_2277.pdf` | Data report & pipeline (9 pages) |

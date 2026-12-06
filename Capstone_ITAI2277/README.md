@@ -31,7 +31,7 @@ The code lives in the team repository linked above. This folder holds the report
 ## Featured Project — EverFlavor AI
 
 | Item | Details |
-|---|---|
+| --- | --- |
 | **System** | Conversational multi-agent recipe assistant (CrewAI + local Ollama models) |
 | **Agents** | Nutritionist & Preference · Chef · Sourcing, plus a safety gate written in code |
 | **Cuisine families** | Asian · European · Latin American · African · Middle Eastern |
@@ -60,7 +60,7 @@ What I built:
 ### Team Roles
 
 | Member | Role |
-|---|---|
+| --- | --- |
 | **Francisco Medina** | Lead developer: architecture, code, testing, and releases |
 | **Chloe Tu** | Project concept and idea; sprite and visual design; project management and documentation; hosts the repository |
 | **Eva Abou abou harb** | Sprite and visual design; project management and documentation |
@@ -70,7 +70,7 @@ What I built:
 ## Project Directory
 
 | Folder | Phase | Description |
-|---|---|---|
+| --- | --- | --- |
 | [Phase-01-Capstone-Proposal](./Phase-01-Capstone-Proposal/) | 01 · Week 3 | Problem, user personas, three-agent design, planned stack |
 | [Phase-02-Data-Pipeline-and-EDA](./Phase-02-Data-Pipeline-and-EDA/) | 02 · Weeks 4–6 | Data sources, cleaning, feature engineering, EDA, privacy notes |
 | [Phase-03-Trained-Models-and-Evaluation](./Phase-03-Trained-Models-and-Evaluation/) | 03 · Weeks 7–10 | Four trained models, local LLM agent tests, safety gate |
@@ -95,7 +95,7 @@ What I built:
 ## Tools & Frameworks
 
 | Category | Tools |
-|---|---|
+| --- | --- |
 | Language & data | Python 3.12 · pandas · Parquet |
 | Machine learning | scikit-learn · PyTorch · torchvision |
 | Agents & LLMs | CrewAI · Ollama (llama3.2, granite4.1:3b) |
@@ -108,6 +108,6 @@ What I built:
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

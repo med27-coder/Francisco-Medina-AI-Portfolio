@@ -10,7 +10,7 @@ The final report documents the full project, from data to models to safety to te
 ## Highlights
 
 | Area | Result |
-|---|---|
+| --- | --- |
 | Live data | ~198,000 publishable recipes from 64 countries (291,755 cleaned, 92 countries in total) |
 | Food Graph | One sourced graph from world regions down to 3,869 dishes and every recipe |
 | Testing | 1,095 automated tests, 202 red-team checks, 26 data-validation checks |
@@ -36,5 +36,5 @@ The final report documents the full project, from data to models to safety to te
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Capstone_Final_Report_EverGlow_ITAI_2277.pdf` | Capstone final report (17 pages) |

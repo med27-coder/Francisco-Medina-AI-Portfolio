@@ -19,7 +19,7 @@ People want flavorful food from other cultures, but time, energy, missing ingred
 ## Proposed Design
 
 | Agent | Role |
-|---|---|
+| --- | --- |
 | Nutritionist & Preference Agent | Tracks remaining calories, goals, and every declared restriction |
 | Chef Agent | Writes authentic recipes from five cuisine families and suggests substitutions |
 | Sourcing Agent | Finds the closest specialty supermarket within the user's driving radius |
@@ -31,6 +31,6 @@ A good proposal starts with real users and a narrow problem, not with a model. W
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Phase_01_EverGlow_ITAI_2277.pdf` | Written project proposal (13 pages) |
 | `Capstone_Proposal_Slides_EverGlow_ITAI_2277.pdf` | Proposal presentation slides (16 slides) |

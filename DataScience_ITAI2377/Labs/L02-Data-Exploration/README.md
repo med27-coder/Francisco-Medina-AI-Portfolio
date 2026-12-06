@@ -23,5 +23,5 @@ Open `L02_Francisco_Medina_ITAI2377.ipynb` in [Google Colab](https://colab.resea
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L02_Francisco_Medina_ITAI2377.ipynb` | Full data exploration notebook |

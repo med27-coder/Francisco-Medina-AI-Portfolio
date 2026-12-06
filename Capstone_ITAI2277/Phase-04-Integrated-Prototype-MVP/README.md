@@ -9,7 +9,7 @@
 **EverFlavor Kitchen**: a live web app that anyone can open from a phone or computer. It is a pixel-art kitchen with a chef who reads out each result.
 
 | Feature | What the user gets |
-|---|---|
+| --- | --- |
 | First-visit setup | Three questions (foods to avoid, diets, calories) that form the safety profile |
 | Find recipes | Recipes near the calorie target that passed the safety gate, with filters and sorting |
 | Check my recipe | Paste any recipe and the gate explains each problem in plain English |
@@ -34,5 +34,5 @@ Turning models into a product is its own body of work. The waiter follows strict
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Phase_04_EverGlow_ITAI_2277.pdf` | Working prototype / MVP report (24 pages) |

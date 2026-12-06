@@ -15,7 +15,7 @@ Built a binary classifier to predict whether a video game would be a commercial 
 ## Results
 
 | Metric | Flawed Model | Corrected Model |
-|---|---|---|
+| --- | --- | --- |
 | Accuracy | 99.94% | 91.14% |
 | Precision | 99.50% | 63.29% |
 | Recall | 100% | 62.66% |
@@ -37,6 +37,6 @@ Open `L08_Notebook_FranciscoMedina_ITAI2377.ipynb` in [Google Colab](https://col
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `L08_Notebook_FranciscoMedina_ITAI2377.ipynb` | Full ML prediction notebook |
 | `L08_Journal_FranciscoMedina_ITAI2377.pdf` | Reflective journal — includes data leakage discovery |

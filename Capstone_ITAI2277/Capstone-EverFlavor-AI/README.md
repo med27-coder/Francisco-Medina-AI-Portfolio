@@ -18,7 +18,7 @@ The code lives in the team repository above (hosted by Chloe Tu). This folder li
 EverFlavor AI helps people decide what to cook, and only suggests food they can actually eat. A user describes a meal in plain language. For example: *550 calories left, no pork, something bold from Middle Eastern or Latin American cuisine, within a 15-minute drive.* The system returns:
 
 | Output | What the user receives |
-|---|---|
+| --- | --- |
 | Recipe | A complete step-by-step recipe from one of five cuisine families (Asian, European, Latin American, African, Middle Eastern) |
 | Substitutions | Ingredient swaps when something is missing or restricted |
 | Nutrition | Calories and macronutrients per serving |
@@ -32,7 +32,7 @@ EverFlavor AI helps people decide what to cook, and only suggests food they can 
 ## Project Timeline
 
 | Phase | Weeks | Date | Deliverable |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Phase 01](../Phase-01-Capstone-Proposal/) | Week 3 | Sep 10, 2026 | Project proposal: the idea, target users, and three-agent design |
 | [Phase 02](../Phase-02-Data-Pipeline-and-EDA/) | Weeks 4–6 | Oct 1, 2026 | Data pipeline and exploratory analysis across recipe, nutrition, and product sources |
 | [Phase 03](../Phase-03-Trained-Models-and-Evaluation/) | Weeks 7–10 | Oct 26, 2026 | Trained models and evaluation: cuisine classifier, nutrition estimator, country of origin, food freshness |

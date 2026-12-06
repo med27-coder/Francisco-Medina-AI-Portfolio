@@ -5,14 +5,14 @@
 A short, employer-facing presentation (5 slides) of my key learnings and projects from the AI capstone.
 
 | File | Description |
-|---|---|
+| --- | --- |
 | [`Pf_Francisco_Medina_ITAI_2277.pdf`](./Pf_Francisco_Medina_ITAI_2277.pdf) | Submitted presentation (PDF, links are clickable) |
 | [`Pf_Francisco_Medina_ITAI_2277.pptx`](./Pf_Francisco_Medina_ITAI_2277.pptx) | Editable PowerPoint source with speaker notes |
 
 ## Slide Outline
 
 | # | Slide | What it covers |
-|---|---|---|
+| --- | --- | --- |
 | 1 | **Introduction** | Name, program, and my AI focus areas: multi-agent systems & LLMs, machine learning & evaluation, computer vision, shipping AI products |
 | 2 | **Highlight 1 — EverFlavor AI** | The capstone: a live multi-agent recipe assistant (Nutritionist → Chef → Safety gate → Sourcing). My role: lead developer (~92% of commits). ~198K live recipes, 64 countries, 1,095 tests, 202 red-team checks. What I learned and the tools I used |
 | 3 | **Highlight 2 — Models & safety** | Cuisine classifier (0.77 accuracy, 0.62 macro F1), country of origin (89.3%), food freshness CV (98.8% produce, 87.4% fish), calorie calculator (2.2% median error), and a chart of allergen-flag recall |

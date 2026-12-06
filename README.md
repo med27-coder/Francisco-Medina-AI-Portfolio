@@ -63,7 +63,7 @@ I am an Applied AI student at Houston Community College, specializing in compute
 A user describes a meal in plain language (calories left, restrictions, cuisine, driving distance). EverFlavor returns a recipe, substitutions, nutrition, and nearby stores. Every recipe is checked ingredient by ingredient against allergies, religious rules, and ethical diets. Safety decisions come from plain back-end code and never from the AI model.
 
 | Item | Details |
-|---|---|
+| --- | --- |
 | **Repository** | [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI) |
 | **Live app** | [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/) |
 | **Scale** | ~198,000 live recipes from 64 countries · 3,869 dishes in a sourced Food Graph |
@@ -80,10 +80,10 @@ A user describes a meal in plain language (calories left, restrictions, cuisine,
 
 ### Computer Vision — [ITAI 1378](https://eagleonline.hccs.edu/courses/317901)
 
-**Labs**
+#### Labs
 
 | Lab | Description |
-|---|---|
+| --- | --- |
 | [L02 — Image Processing](./CompVision_ITAI1378/Labs/L02-Image-Processing/) | OpenCV · filtering · histogram equalization · journal |
 | [L03 — Classical ML Vision](./CompVision_ITAI1378/Labs/L03-Classical-ML-Vision/) | Feature engineering + Scikit-learn classifiers |
 | [L04 — Neural Network Workshop](./CompVision_ITAI1378/Labs/L04-Neural-Network-Workshop/) | Feedforward NN with PyTorch · reflective journal |
@@ -94,10 +94,10 @@ A user describes a meal in plain language (calories left, restrictions, cuisine,
 | [L10 — Agent Framework](./CompVision_ITAI1378/Labs/L10-Agent-Framework/) | Tools, memory, and workflow from scratch |
 | [L11 — Object Tracking](./CompVision_ITAI1378/Labs/L11-Object-Tracking/) | Persistent IDs + zone-based event detection |
 
-**Assignments**
+#### Assignments
 
 | Assignment | Description |
-|---|---|
+| --- | --- |
 | [A01 — Real-World CV Essay](./CompVision_ITAI1378/Assignments/A01-Real-World-CV-Essay/) | Self-driving cars · sensor fusion · ethical challenges |
 | [A02 — Image Enhancement Skit](./CompVision_ITAI1378/Assignments/A02-Image-Enhancement-Skit/) | Creative quest: histogram eq, sharpening, noise reduction |
 
@@ -112,29 +112,29 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 **Case Studies** — each diagnoses a documented real-world problem and proposes a targeted AI solution
 
 | Case Study | Description |
-|---|---|
+| --- | --- |
 | [AI in Government](./AIApplications_ITAI2372/Case-Studies/AI_in_Government_CaseStudy_Medina.docx) | HMRC Connect fraud detection (£4.6B recovered in 2024/25) and the London ULEZ camera-vandalism backlash · proposed a Proactive Benefits Enrollment System redirecting the same data-matching toward £24B in unclaimed UK benefits · illustrated with the video game *Orwell: Keeping an Eye on You* |
 | [AI in Manufacturing](./AIApplications_ITAI2372/Case-Studies/AI_in_Manufacturing_CaseStudy_Medina.docx) | Siemens Amberg (99.9990% quality) via a 2026 *Information Systems Journal* field study, contrasted with Tesla's 2018 over-automation admission · proposed an 8D-Aligned Explainable AI Quality Assistant targeting the documented worker-trust gap |
 | [AGI in Transportation](./AIApplications_ITAI2372/Case-Studies/AGI_in_Transportation_CaseStudy_Medina.docx) | Narrow AI's long-tail edge-case wall vs. DeepMind's AGI framework · proposed an AGI-Orchestrated Logistics System reasoning across trucking, warehousing, and supply chains |
 | [Ethical & Societal Implications of AI](./AIApplications_ITAI2372/Case-Studies/A09_Ethical_Societal_Implications_Medina.docx) | Facial recognition and predictive policing bias (ProPublica's COMPAS investigation, Detroit's 96% error-rate admission), analyzed through the Ubisoft *Watch Dogs* series as an extended narrative lens |
 
-**Projects**
+#### Projects
 
 | Project | Description |
-|---|---|
+| --- | --- |
 | [PayPal Fraud Detection (Group Anubis)](./AIApplications_ITAI2372/Projects/A04_Anubis_Francisco_Medina_ITAI2372.docx) | Group case study on PayPal's fraud detection pipeline: deep learning ensembles, graph neural networks, behavioral biometrics · 9 references |
 
 **Guided Module Assignments** — structured research-and-reflection format scored against a fixed rubric
 
 | Assignment | Description |
-|---|---|
+| --- | --- |
 | [M03 #1 — Healthcare: Retina AI](./AIApplications_ITAI2372/Guided-Assignments/M03_Assignment1_Healthcare_Retina_AI_Medina.docx) | Google's diabetic retinopathy model (128,000 images, 54 ophthalmologists) · training bias · patient journey diagram · ethics reflection on data ownership and equity |
 | [M03 #2 — Agriculture: Weather AI](./AIApplications_ITAI2372/Guided-Assignments/M03_Assignment2_Agriculture_Weather_AI_Medina.docx) | Hyperlocal AI forecasting for a 400-acre Texas wheat farm · frost-risk cost/benefit analysis · 14-day farm action plan · digital divide in agriculture |
 
-**Industry Reports**
+#### Industry Reports
 
 | Assignment | Description |
-|---|---|
+| --- | --- |
 | [A02 — AI Advancements & Regulation](./AIApplications_ITAI2372/Industry-Reports/A02_AI_Advancements_Medina.docx) | EU AI Act vs. Australia · agentic AI, sparse attention, AI in space exploration |
 | [A03 — Healthcare & Agriculture](./AIApplications_ITAI2372/Industry-Reports/A03_Healthcare_Agriculture_Medina.docx) | Retinal diagnostics (DeepMind, IDx-DR) · AI drug discovery (AlphaFold, Insilico) · precision agriculture |
 | [A03 — Smart Cities: Healthcare & Agriculture](./AIApplications_ITAI2372/Industry-Reports/A03_SmartCities_Healthcare_Agriculture_Medina.docx) | Alternate draft covering the same healthcare diagnostics and precision agriculture material as the main A03 report |
@@ -149,16 +149,16 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ### Natural Language Processing — [ITAI 2373](https://eagleonline.hccs.edu/courses/320853)
 
-**Labs**
+#### Labs
 
 | Lab | Description |
-|---|---|
+| --- | --- |
 | [Mod08 — StudyBot Agent](./NLP_ITAI2373/Labs/Mod08-StudyBot-Agent/) | LangChain + LangGraph agent · tools · memory · Ollama |
 
-**Assignments**
+#### Assignments
 
 | Assignment | Description |
-|---|---|
+| --- | --- |
 | [Mod02 — Text Preprocessing](./NLP_ITAI2373/Assignments/Mod02-Text-Preprocessing/) | Cleaning · TF-IDF · GloVe word embeddings |
 | [Mod04 — Prompt Engineering → PRD](./NLP_ITAI2373/Assignments/Mod04-Prompt-Engineering-PRD/) | Zero-shot → few-shot → CoT → persona+constraints |
 | [MD13 — Privacy & AI Surveillance](./NLP_ITAI2373/Assignments/MD13-Privacy-AI-Surveillance/) | Argumentative essay · facial recognition · PEEL · MLA 9 |
@@ -169,20 +169,20 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ### Deep Learning — [ITAI 2376](https://eagleonline.hccs.edu/courses/325583)
 
-**Labs**
+#### Labs
 
 | Lab | Description |
-|---|---|
+| --- | --- |
 | [Module 02 — NN Foundations](./DeepLearning_ITAI2376/Labs/Module02-Neural-Network-Foundations/) | Build NNs from scratch · PyTorch vs TensorFlow |
 | [Module 03 — CNN Puppy or Bagel](./DeepLearning_ITAI2376/Labs/Module03-CNN-Puppy-or-Bagel/) | CNN with data augmentation in Keras |
 | [L05 — RNNs vs Transformers vs ViT](./DeepLearning_ITAI2376/Labs/L05-RNNs-Transformers-ViT/) | Architectural evolution: RNNs → BERT → Vision Transformer |
 | [L08 — Diffusion Image Generation](./DeepLearning_ITAI2376/Labs/L08-Diffusion-Image-Generation/) | DDPM + U-Net on CelebA · includes analysis report |
 | [L09 — RL Foundations: CartPole](./DeepLearning_ITAI2376/Labs/L09-RL-CartPole/) | Q-learning agent via reward signals |
 
-**Assignments**
+#### Assignments
 
 | Assignment | Description |
-|---|---|
+| --- | --- |
 | [A01 — HuggingFace vs GPT-4 API](./DeepLearning_ITAI2376/Assignments/A01-HuggingFace-vs-GPT4/) | Comparative analysis: open-source vs proprietary LLM |
 | [A02 — Neural Network Zoo: GANs](./DeepLearning_ITAI2376/Assignments/A02-GAN-Octopus/) | GAN Octopus presentation + written reflection |
 | [A03 — Backpropagation for Kids](./DeepLearning_ITAI2376/Assignments/A03-Backpropagation-for-Kids/) | Group presentation for non-technical audience |
@@ -194,10 +194,10 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ### Data Science & AI — [ITAI 2377](https://eagleonline.hccs.edu/courses/315700)
 
-**Labs**
+#### Labs
 
 | Lab | Description |
-|---|---|
+| --- | --- |
 | [L02 — Data Exploration](./DataScience_ITAI2377/Labs/L02-Data-Exploration/) | Pandas EDA · GitHub datasets · summary statistics |
 | [L04 — DL Data Preprocessing](./DataScience_ITAI2377/Labs/L04-DL-Data-Preprocessing/) | Images · text · time series · video · audio · journal |
 | [L05 — Preprocessing for GenAI](./DataScience_ITAI2377/Labs/L05-Preprocessing-for-GenAI/) | NLTK · GloVe · DistilBERT embeddings · BBC corpus · journal |
@@ -222,7 +222,7 @@ Coursework covering foundational machine learning concepts and applied assignmen
 > [View Machine Learning Portfolio](./MachineLearning_Portfolio/README.md)
 
 | Assignment | Folder |
-|---|---|
+| --- | --- |
 | Assignment 1 | [View assignment](./MachineLearning_Portfolio/assignment-1/) |
 | Assignment 2 | [View assignment](./MachineLearning_Portfolio/Assignment-2/) |
 | Assignment 3 | [View assignment](./MachineLearning_Portfolio/assignment-3/) |
@@ -239,6 +239,6 @@ The EverFlavor AI code has its own license in the [team repository](https://gith
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

@@ -16,7 +16,7 @@ Data science is where statistics, programming, and domain knowledge intersect to
 ## Labs
 
 | Lab | Topic | Files |
-|---|---|---|
+| --- | --- | --- |
 | [L02](./Labs/L02-Data-Exploration/) | Data Exploration with Pandas | Notebook |
 | [L04](./Labs/L04-DL-Data-Preprocessing/) | Deep Learning Data Preprocessing | Notebook + Journal |
 | [L05](./Labs/L05-Preprocessing-for-GenAI/) | Data Preprocessing for Generative AI | Notebook + Journal |
@@ -26,6 +26,6 @@ Data science is where statistics, programming, and domain knowledge intersect to
 
 ## Contact
 
-- **Email:** franciscomed927@gmail.com
+- **Email:** [franciscomed927@gmail.com](mailto:franciscomed927@gmail.com)
 - **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
 - **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)

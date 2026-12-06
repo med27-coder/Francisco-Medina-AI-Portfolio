@@ -18,7 +18,7 @@ No large language model was fine-tuned. We tested existing local models and buil
 ## Results
 
 | Component | Method | Headline result |
-|---|---|---|
+| --- | --- | --- |
 | Cuisine classifier | Ingredient counts + class-balanced Logistic Regression | Val accuracy **0.77**, macro F1 **0.62** |
 | Nutrition estimator | TF-IDF + Ridge, then HistGradientBoosting with USDA features | Typical error ~102 kcal |
 | Origin model (37 countries) | TF-IDF of title + ingredients, Logistic Regression, 70% confidence cutoff | **89.3%** correct on the 74.7% of recipes that pass the cutoff |
@@ -36,5 +36,5 @@ Match each problem to the simplest method you can check and explain. Linear mode
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Phase_03_EverGlow_ITAI_2277.pdf` | Trained model & evaluation report (16 pages) |

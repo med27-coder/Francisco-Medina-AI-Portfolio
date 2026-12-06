@@ -11,6 +11,7 @@ Examine the real-world privacy and fairness harms caused by AI-powered facial re
 Argumentative essay structured around the PEEL paragraph method, grounded in documented wrongful arrest cases and supported by peer-reviewed sources and policy reports.
 
 **Core cases examined:**
+
 - **Randal Reid (2022):** Spent six days in jail due to a facial recognition false match for a crime committed in a state he had never visited
 - **Angela Lipps (2026):** Lost six months of freedom, her home, her car, and her dog after U.S. Marshals arrested her at gunpoint based solely on an AI match — bank records that cleared her were available within a week
 
@@ -33,5 +34,5 @@ The most striking finding: both Lipps and Reid were cleared not by the systems t
 ## Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `MD13_Privacy_FranciscoMedina_ITAI2373.pdf` | Full argumentative essay |
