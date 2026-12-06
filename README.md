@@ -34,7 +34,9 @@ A user describes a meal in plain language (calories left, restrictions, cuisine,
 | 🧪 **Quality** | 1,095 automated tests · 202 red-team checks · CI on every push |
 | 🛠️ **Stack** | Python · Streamlit · CrewAI · Ollama · scikit-learn · USDA FoodData Central · Open Food Facts |
 
-> 📁 [View capstone project folder](./Capstone_ITAI2277/)
+**Inside the course folder:** [phase reports 01–05](./Capstone_ITAI2277/) · [notes & key resources](./Capstone_ITAI2277/Notes-and-Key-Resources/) · [portfolio presentation (PDF)](./Capstone_ITAI2277/Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
+
+> 📁 [View full capstone course folder](./Capstone_ITAI2277/)
 
 ---
 

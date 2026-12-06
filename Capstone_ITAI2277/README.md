@@ -1,69 +1,91 @@
-# EverFlavor AI — Multi-Agent Diet & Discovery System
+# AI Capstone — ITAI 2277
 
-**Course:** ITAI 2277 Capstone | Fall 2026  
-**Professor:** Anna Devarakonda  
-**Institution:** Houston City College  
-**Team:** EverGlow — Chloe Tu, Eva Abou abou harb, Francisco Medina  
+**Student:** Francisco Medina  
+**Instructor:** Professor Anna Devarakonda  
+**Institution:** Houston City College | Applied AI & Robotics  
+**Course:** Artificial Intelligence Resources ITAI 2277 | Fall 2026  
 
-> 🔗 **Repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
-> 🍳 **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://www.python.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?logo=streamlit)](https://everflavor-ai-kitchen.streamlit.app/)
+[![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-6C63FF)](https://docs.crewai.com)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikit-learn)](https://scikit-learn.org)
+[![PyTorch](https://img.shields.io/badge/PyTorch-CV-EE4C2C?logo=pytorch)](https://pytorch.org)
+[![Tests](https://img.shields.io/badge/tests-1095_passing-2E7D32)](https://github.com/Chloe-Tu2/The-EverFlavor-AI)
 
-The code lives in the team repository above (hosted by Chloe Tu). This folder links to it rather than copying it.
+> 🔗 **Project repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
+> 🍳 **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)  
+> 🎤 **Portfolio presentation:** [Pf_Francisco_Medina_ITAI_2277.pdf](./Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
 
 ---
 
-## What It Is
+## Course Overview
 
-EverFlavor AI helps people decide what to cook, and only suggests food they can actually eat. A user describes a meal in plain language. For example: *550 calories left, no pork, something bold from Middle Eastern or Latin American cuisine, within a 15-minute drive.* The system returns:
+ITAI 2277 is the capstone course of the Applied AI & Robotics program. It takes one team project from idea to deployed system in five phases: proposal, data pipeline, trained models, an integrated prototype, and a final presentation.
 
-| Output | What the user receives |
+My team, **EverGlow** (Chloe Tu, Eva Abou abou harb, and me), built **EverFlavor AI**. It is a live multi-agent recipe system. A person describes a meal in plain language, and it returns a recipe they can safely eat, with nutrition and a place to buy the ingredients.
+
+The code lives in the team repository linked above. This folder holds the reports for each phase, my notes on the key topics, the resources we used, and my portfolio presentation.
+
+---
+
+## Featured Project — EverFlavor AI
+
+| | |
 |---|---|
-| Recipe | A complete step-by-step recipe from one of five cuisine families (Asian, European, Latin American, African, Middle Eastern) |
-| Substitutions | Ingredient swaps when something is missing or restricted |
-| Nutrition | Calories and macronutrients per serving |
-| Store | Shops likely to stock the specialty ingredients |
-| Safety | Every recipe checked ingredient by ingredient against allergies, religious rules, ethical diets, and calorie goals |
+| **System** | Conversational multi-agent recipe assistant (CrewAI + local Ollama models) |
+| **Agents** | Nutritionist & Preference · Chef · Sourcing, plus a safety gate written in code |
+| **Cuisine families** | Asian · European · Latin American · African · Middle Eastern |
+| **Live data** | ~198,000 publishable recipes from 64 countries (291,755 cleaned in total) |
+| **Trained models** | Cuisine classifier · nutrition estimator · country of origin · food freshness (CV) |
+| **Quality** | 1,095 automated tests · 202 red-team checks · CI on every push |
+| **Release** | v0.8.0 beta *Atlas Foundations* (Nov 30, 2026), with v0.9.0 work live |
+| **Safety rule** | The model proposes and the code decides. An LLM never makes a safety call. |
 
-**The core design rule: the model proposes, the code decides.** Safety decisions come from rules written in plain back-end code and never from an AI model. Every fact about a dish comes from a cited source (Wikipedia, Wikidata, USDA).
-
----
-
-## Project Timeline
-
-| Phase | Weeks | Date | Deliverable |
-|---|---|---|---|
-| Phase 01 | Week 3 | Sep 10, 2026 | Project proposal: the idea, target users, and three-agent design |
-| Phase 02 | Weeks 4–6 | Oct 1, 2026 | Data pipeline and exploratory analysis across recipe, nutrition, and product sources |
-| Phase 03 | Weeks 7–10 | Oct 26, 2026 | Trained models and evaluation: cuisine classifier, nutrition estimator, country of origin, food freshness |
-| Phase 04 | Weeks 11–13 | Nov 16, 2026 | Working prototype: *EverFlavor Kitchen*, a live pixel-art Streamlit app with themed kitchens, a waiter guide, and a safety gate |
-| Final | — | Dec 5, 2026 | Final report and presentation: v0.8.0 beta release and v0.9.0 work, 19-slide deck, live demos |
+> 📁 [Full project summary](./Capstone-EverFlavor-AI/)
 
 ---
 
-## Highlights
+## Project Directory
 
-- **Release:** v0.8.0 beta *Atlas Foundations* (Nov 30, 2026), with post-release work on main leading to v0.9.0
-- **Live data:** ~198,000 publishable recipes from 64 countries. The full cleaned table has 291,755 recipes from 92 countries.
-- **Food Graph:** a single graph from the world down to each recipe (regions → countries → 3,869 dishes → recipes), and every edge records its source
-- **Agents:** a sequential CrewAI workflow (Nutritionist & Preference → Chef → Sourcing), with a code-only safety filter that the LLM cannot override
-- **Testing:** 1,095 automated tests passing, 202 red-team checks, 26 data-validation checks, and security checks, all run in CI on every push
-- **Models:** a cuisine-family baseline (macro F1 0.62), a country-of-origin model (~90% validation accuracy), and a USDA-based calorie calculator (2.2% median error)
-- **Recipe ranking:** a transparent 0–100 Recipe Quality Score (photo, completeness, provenance, cuisine mapping), shown on every card
-
----
-
-## Technologies
-
-Python 3.12 · pandas · Parquet · scikit-learn · Streamlit · CrewAI · Ollama (llama3.2, granite4.1:3b) · Hugging Face datasets · USDA FoodData Central · Open Food Facts · Google Places · pytest · Ruff · mypy · GitHub Actions · CodeQL
-
-**Data sources:** Food.com (Kaggle, CC0), Hugging Face recipes with nutrition, CulinaryDB, TheMealDB, Wikibooks Cookbook, USDA FoodData Central, Open Food Facts, Wikimedia Commons, and OpenStreetMap. Only open-license or research-use data is used; forums and social media are never scraped.
+| Folder | Phase | Description |
+|---|---|---|
+| [Phase-01-Capstone-Proposal](./Phase-01-Capstone-Proposal/) | 01 · Week 3 | Problem, user personas, three-agent design, planned stack |
+| [Phase-02-Data-Pipeline-and-EDA](./Phase-02-Data-Pipeline-and-EDA/) | 02 · Weeks 4–6 | Data sources, cleaning, feature engineering, EDA, privacy notes |
+| [Phase-03-Trained-Models-and-Evaluation](./Phase-03-Trained-Models-and-Evaluation/) | 03 · Weeks 7–10 | Four trained models, local LLM agent tests, safety gate |
+| [Phase-04-Integrated-Prototype-MVP](./Phase-04-Integrated-Prototype-MVP/) | 04 · Weeks 11–13 | Live Streamlit app *EverFlavor Kitchen*, testing, deployment |
+| [Phase-05-Final-Report](./Phase-05-Final-Report/) | 05 · Final | Final report: v0.8.0 release, safety results, limits, lessons |
+| [Capstone-EverFlavor-AI](./Capstone-EverFlavor-AI/) | Full arc | The whole project on one page: start here |
+| [Notes-and-Key-Resources](./Notes-and-Key-Resources/) | Reference | Notes on the key topics and links to every resource used |
+| [Presentation](./Presentation/) | Portfolio | 5-slide employer presentation `Pf_Francisco_Medina_ITAI_2277.pdf` |
 
 ---
 
-## Lessons Learned
+## Key Learning Outcomes
 
-- **Measure first.** The first independent check found real misses that an AI-labeled check had hidden.
-- **Real labels are wrong.** Goat cheese was labeled vegan and coconut milk as dairy, so a stored diet label must never bypass the ingredient check.
-- **The model proposes and the code decides.** This rule held up under every red-team round.
-- **Real people have several rules at once.** Tests must combine restrictions instead of checking them one at a time.
-- **People make the final safety decisions.** An AI checking an AI is not independent.
+- **Multi-agent system design:** split one plain-language request across agents with clear roles and tools.
+- **Safety by code:** dietary and allergy rules live in deterministic code that a language model cannot override.
+- **Data before models:** combining and cleaning sources with different licenses mattered more than any model choice.
+- **Honest evaluation:** every model has a validation set, a model card, and its limits written down.
+- **Shipping:** a live app with CI, tests, red-team checks, and release notes. The work goes past notebooks.
+
+---
+
+## Tools & Frameworks
+
+| Category | Tools |
+|---|---|
+| Language & data | Python 3.12 · pandas · Parquet |
+| Machine learning | scikit-learn · PyTorch · torchvision |
+| Agents & LLMs | CrewAI · Ollama (llama3.2, granite4.1:3b) |
+| App & deployment | Streamlit · Streamlit Community Cloud |
+| Data access | Kaggle · Hugging Face datasets · USDA FoodData Central · Open Food Facts · Wikidata · Google Places |
+| Quality | pytest · Ruff · mypy · GitHub Actions · CodeQL |
+| Workspace | Google Colab · VS Code · Jupyter · Git & GitHub |
+
+---
+
+## Contact
+
+- **Email:** franciscomed927@gmail.com
+- **LinkedIn:** [Francisco Medina](https://www.linkedin.com/in/francisco-medina-9b015b380/)
+- **GitHub:** [github.com/med27-coder](https://github.com/med27-coder)
