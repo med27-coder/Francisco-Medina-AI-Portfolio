@@ -28,6 +28,7 @@
 ![Jupyter](https://img.shields.io/badge/tool-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/tool-Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/hardware-Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)](./LICENSE)
 
 ---
 
@@ -221,6 +222,14 @@ Coursework covering foundational machine learning concepts and applied assignmen
 | Assignment 1 | [View assignment](./MachineLearning_Portfolio/assignment-1/) |
 | Assignment 2 | [View assignment](./MachineLearning_Portfolio/Assignment-2/) |
 | Assignment 3 | [View assignment](./MachineLearning_Portfolio/assignment-3/) |
+
+---
+
+## License
+
+My own code and documentation in this repository are released under the [MIT License](./LICENSE).
+Team and group work (the EverFlavor AI capstone reports, team assignments, and co-authored presentations) belongs to all of its authors and is shared here as part of my portfolio.
+The EverFlavor AI code has its own license in the [team repository](https://github.com/Chloe-Tu2/The-EverFlavor-AI).
 
 ---
 
