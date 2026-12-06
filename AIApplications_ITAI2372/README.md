@@ -1,6 +1,6 @@
 # AI Applications — ITAI 2372
 
-**Houston City College · Prof. Sridhar Ganti · Summer 2026**
+**Houston Community College · Prof. Sridhar Ganti · Summer 2026**
 
 Cross-industry study of applied AI: four in-depth case studies with original solution proposals, a group fraud-detection project, two guided module assignments, and six industry/topic reports (plus a combined master reference for the healthcare and agriculture material). All written work is fully cited (MLA 9) and delivered as formatted, professional documents.
 

@@ -2,7 +2,7 @@
 
 **Student:** Francisco Medina  
 **Instructor:** Professor Sitaram Ayyagari  
-**Institution:** Houston City College | Department of Computer Science  
+**Institution:** Houston Community College | Department of Computer Science  
 **Course:** Data Science Artificial Intel ITAI-2377 | Spring 2026  
 
 ---

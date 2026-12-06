@@ -34,7 +34,9 @@
 
 ## About Me
 
-I am an Applied AI student at Houston City College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
+I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
+
+> **Note:** Houston Community College and Houston City College are the same school. The college changed its name while this portfolio was being built, so earlier course pages use Houston Community College and the newer capstone pages use Houston City College.
 
 ## Technical Skills
 

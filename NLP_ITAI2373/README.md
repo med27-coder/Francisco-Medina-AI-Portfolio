@@ -2,7 +2,7 @@
 
 **Student:** Francisco Medina  
 **Instructor:** Professor Srikanth Bhakthan  
-**Institution:** Houston City College | Department of Computer Science  
+**Institution:** Houston Community College | Department of Computer Science  
 **Course:** Natural Language Processing ITAI-2373 | Spring 2026  
 
 ---
