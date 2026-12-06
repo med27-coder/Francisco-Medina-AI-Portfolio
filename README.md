@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals.
+I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
 
 ## Technical Skills
 
@@ -11,10 +11,30 @@ I am an Applied AI student at Houston Community College, specializing in compute
 - **Computer Vision:** OpenCV, YOLOv8, TensorFlow Hub, CLIP, BLIP, SSD MobileNet
 - **Generative AI:** Diffusion Models (DDPM), GANs, Visual Language Models
 - **NLP:** HuggingFace Transformers, LangChain, LangGraph, Gemini API, TF-IDF, GloVe
-- **AI Agents:** PRA loop, LangGraph StateGraph, Ollama (local LLM), Claude API, RAG pipelines, Zone Analytics
-- **Data Science:** Pandas, Scikit-learn, Feature Engineering, Data Leakage Detection
+- **AI Agents:** PRA loop, LangGraph StateGraph, CrewAI multi-agent workflows, Ollama (local LLM), Claude API, RAG pipelines, Zone Analytics
+- **Data Science:** Pandas, Parquet, Scikit-learn, Feature Engineering, Data Leakage Detection, multi-source data integration
+- **Apps & Deployment:** Streamlit (live deployed app), Gradio
+- **Software Quality:** pytest, Ruff, mypy, GitHub Actions CI, CodeQL, red-team testing
 - **Research & Analysis:** Industry AI case studies, MLA 9 / APA technical writing, data visualization (matplotlib)
-- **Tools:** Jupyter Notebooks, Google Colab, Git, GitHub, Gradio
+- **Tools:** Jupyter Notebooks, Google Colab, VS Code, Git, GitHub
+
+---
+
+## ⭐ Capstone — EverFlavor AI (ITAI 2277)
+
+**Multi-Agent Diet & Discovery System** · Team EverGlow (Chloe Tu, Eva Abou abou harb, Francisco Medina) · Fall 2026
+
+A user describes a meal in plain language (calories left, restrictions, cuisine, driving distance). EverFlavor returns a recipe, substitutions, nutrition, and nearby stores. Every recipe is checked ingredient by ingredient against allergies, religious rules, and ethical diets. Safety decisions come from plain back-end code and never from the AI model.
+
+| | |
+|---|---|
+| 🔗 **Repository** | [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI) |
+| 🍳 **Live app** | [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/) |
+| 📊 **Scale** | ~198,000 live recipes from 64 countries · 3,869 dishes in a sourced Food Graph |
+| 🧪 **Quality** | 1,095 automated tests · 202 red-team checks · CI on every push |
+| 🛠️ **Stack** | Python · Streamlit · CrewAI · Ollama · scikit-learn · USDA FoodData Central · Open Food Facts |
+
+> 📁 [View capstone project folder](./Capstone_ITAI2277/)
 
 ---
 
@@ -146,6 +166,28 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [L08 — Video Game Sales Prediction](./DataScience_ITAI2377/Labs/L08-Video-Game-Sales-Prediction/) | Decision Tree · data leakage fix · class imbalance · journal |
 
 > 📁 [View full Data Science course folder](./DataScience_ITAI2377/)
+
+---
+
+## Additional Portfolios
+
+### Robotics — Raspberry Pi Car 5
+
+Development notes and project presentations covering the Raspberry Pi Car 5 and Robot HAT.
+
+> 📁 [View Robotics Portfolio](./Robotics_Portfolio/README.md)
+
+### Machine Learning — ITAI 1371
+
+Coursework covering foundational machine learning concepts and applied assignments.
+
+> 📁 [View Machine Learning Portfolio](./MachineLearning_Portfolio/README.md)
+
+| Assignment | Folder |
+|---|---|
+| Assignment 1 | [View assignment](./MachineLearning_Portfolio/assignment-1/) |
+| Assignment 2 | [View assignment](./MachineLearning_Portfolio/Assignment-2/) |
+| Assignment 3 | [View assignment](./MachineLearning_Portfolio/assignment-3/) |
 
 ---
 
