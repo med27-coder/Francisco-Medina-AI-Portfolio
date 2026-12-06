@@ -2,14 +2,14 @@
 
 **Student:** Francisco Medina  
 **Instructor:** Professor Hardik Gohel  
-**Institution:** Houston Community College | Department of Computer Science  
+**Institution:** Houston City College | Department of Computer Science  
 **Course:** Computer-Vision-Artificial-Intel ITAI-1378 | Spring 2026  
 
 ---
 
 ## About Me & My Interest in Computer Vision
 
-I am an Applied AI student at Houston Community College building expertise in computer vision and AI systems. This course showed me that seeing is not simple — every image is a grid of numbers, and making a machine understand what it sees requires a layered pipeline from pixels to perception to action. From basic OpenCV operations to deploying real-time tracking agents, ITAI 1378 gave me the foundation to build visual AI systems from scratch.
+I am an Applied AI student at Houston City College building expertise in computer vision and AI systems. This course showed me that seeing is not simple — every image is a grid of numbers, and making a machine understand what it sees requires a layered pipeline from pixels to perception to action. From basic OpenCV operations to deploying real-time tracking agents, ITAI 1378 gave me the foundation to build visual AI systems from scratch.
 
 ---
 

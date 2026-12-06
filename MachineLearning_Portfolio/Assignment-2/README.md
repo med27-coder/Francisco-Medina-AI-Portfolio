@@ -1,3 +1,5 @@
+# Assignment 2 — Titanic Survival Prediction (L10)
+
 This assignment involved completing the full machine learning workflow using the Titanic dataset, guiding me through data inspection, cleaning, feature engineering, model development, and evaluation. The goal was to apply the core concepts from Modules 1–10 and produce a working binary classification model that predicts passenger survival.
 
 The project began with identifying the features and label. The label was Survived, and the features included Pclass, Sex, Age, Fare, SibSp, Parch, Cabin, and Embarked. Because the dataset includes known outcomes, this is a supervised learning problem. I examined the dataset structure and confirmed it had 891 rows and 12 columns. Initial exploration showed significant missing values: Age had ~20% missing, Embarked had 2 missing entries, and Cabin had ~77% missing. Cabin was dropped because the amount of missing data made it unreliable for modeling.

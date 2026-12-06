@@ -1,3 +1,5 @@
+# Assignment 1 — L03 Reflection: Types of Machine Learning
+
 Having worked on Module 3 of the Machine Learning course was intriguing since it was 
 a new experience for me. Before this, I had no idea what machine learning was at all. Having 
 gone over the LO3  Exercise, seeing the actual workflow, training models, and understanding 
@@ -15,7 +17,7 @@ human.
 The part I did find challenging was the code itself. This comes from the fact that I have 
 more hands-on experience. I can read and understand the code, but if I'm not able to code it 
 myself, even if I'm just taking the long road of copying the code, it just doesn't fully click. To 
-counter this, I'm thinking of doing what isaid, work on a different exercise and write the code 
+counter this, I'm thinking of doing what I said, work on a different exercise and write the code 
 down, gaining that sense of understanding the code better.  
 
 What sparked my interest was how machine learning can be used in gaming. Such as 

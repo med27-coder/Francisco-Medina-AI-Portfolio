@@ -12,9 +12,9 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-CV-EE4C2C?logo=pytorch)](https://pytorch.org)
 [![Tests](https://img.shields.io/badge/tests-1095_passing-2E7D32)](https://github.com/Chloe-Tu2/The-EverFlavor-AI)
 
-> 🔗 **Project repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
-> 🍳 **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)  
-> 🎤 **Portfolio presentation:** [Pf_Francisco_Medina_ITAI_2277.pdf](./Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
+> **Project repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
+> **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)  
+> **Portfolio presentation:** [Pf_Francisco_Medina_ITAI_2277.pdf](./Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
 
 ---
 
@@ -30,7 +30,7 @@ The code lives in the team repository linked above. This folder holds the report
 
 ## Featured Project — EverFlavor AI
 
-| | |
+| Item | Details |
 |---|---|
 | **System** | Conversational multi-agent recipe assistant (CrewAI + local Ollama models) |
 | **Agents** | Nutritionist & Preference · Chef · Sourcing, plus a safety gate written in code |
@@ -41,7 +41,7 @@ The code lives in the team repository linked above. This folder holds the report
 | **Release** | v0.8.0 beta *Atlas Foundations* (Nov 30, 2026), with v0.9.0 work live |
 | **Safety rule** | The model proposes and the code decides. An LLM never makes a safety call. |
 
-> 📁 [Full project summary](./Capstone-EverFlavor-AI/)
+> [Full project summary](./Capstone-EverFlavor-AI/)
 
 ---
 

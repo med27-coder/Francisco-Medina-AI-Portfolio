@@ -34,7 +34,7 @@
 
 ## About Me
 
-I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
+I am an Applied AI student at Houston City College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
 
 ## Technical Skills
 
@@ -52,23 +52,23 @@ I am an Applied AI student at Houston Community College, specializing in compute
 
 ---
 
-## ⭐ Capstone — EverFlavor AI (ITAI 2277)
+## Capstone — EverFlavor AI (ITAI 2277)
 
 **Multi-Agent Diet & Discovery System** · Team EverGlow (Chloe Tu, Eva Abou abou harb, Francisco Medina) · Fall 2026
 
 A user describes a meal in plain language (calories left, restrictions, cuisine, driving distance). EverFlavor returns a recipe, substitutions, nutrition, and nearby stores. Every recipe is checked ingredient by ingredient against allergies, religious rules, and ethical diets. Safety decisions come from plain back-end code and never from the AI model.
 
-| | |
+| Item | Details |
 |---|---|
-| 🔗 **Repository** | [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI) |
-| 🍳 **Live app** | [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/) |
-| 📊 **Scale** | ~198,000 live recipes from 64 countries · 3,869 dishes in a sourced Food Graph |
-| 🧪 **Quality** | 1,095 automated tests · 202 red-team checks · CI on every push |
-| 🛠️ **Stack** | Python · Streamlit · CrewAI · Ollama · scikit-learn · USDA FoodData Central · Open Food Facts |
+| **Repository** | [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI) |
+| **Live app** | [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/) |
+| **Scale** | ~198,000 live recipes from 64 countries · 3,869 dishes in a sourced Food Graph |
+| **Quality** | 1,095 automated tests · 202 red-team checks · CI on every push |
+| **Stack** | Python · Streamlit · CrewAI · Ollama · scikit-learn · USDA FoodData Central · Open Food Facts |
 
 **Inside the course folder:** [phase reports 01–05](./Capstone_ITAI2277/) · [notes & key resources](./Capstone_ITAI2277/Notes-and-Key-Resources/) · [portfolio presentation (PDF)](./Capstone_ITAI2277/Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
 
-> 📁 [View full capstone course folder](./Capstone_ITAI2277/)
+> [View full capstone course folder](./Capstone_ITAI2277/)
 
 ---
 
@@ -97,7 +97,7 @@ A user describes a meal in plain language (calories left, restrictions, cuisine,
 | [A01 — Real-World CV Essay](./CompVision_ITAI1378/Assignments/A01-Real-World-CV-Essay/) | Self-driving cars · sensor fusion · ethical challenges |
 | [A02 — Image Enhancement Skit](./CompVision_ITAI1378/Assignments/A02-Image-Enhancement-Skit/) | Creative quest: histogram eq, sharpening, noise reduction |
 
-> 📁 [View full Computer Vision course folder](./CompVision_ITAI1378/)
+> [View full Computer Vision course folder](./CompVision_ITAI1378/)
 
 ---
 
@@ -139,7 +139,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [A07 — AI & Blockchain](./AIApplications_ITAI2372/Industry-Reports/A07_ClassNotes_Blockchain_Integration_Medina.docx) | Full history, architecture, and consensus mechanisms · AI-in-blockchain integration · future of autonomous finance |
 | [A08 — AI in Retail](./AIApplications_ITAI2372/Industry-Reports/A08_ClassNotes_AIRetail_Medina.docx) | Computer vision · conversational AI · AI search intent |
 
-> 📁 [View full AI Applications course folder](./AIApplications_ITAI2372/)
+> [View full AI Applications course folder](./AIApplications_ITAI2372/)
 
 ---
 
@@ -159,7 +159,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [Mod04 — Prompt Engineering → PRD](./NLP_ITAI2373/Assignments/Mod04-Prompt-Engineering-PRD/) | Zero-shot → few-shot → CoT → persona+constraints |
 | [MD13 — Privacy & AI Surveillance](./NLP_ITAI2373/Assignments/MD13-Privacy-AI-Surveillance/) | Argumentative essay · facial recognition · PEEL · MLA 9 |
 
-> 📁 [View full NLP course folder](./NLP_ITAI2373/)
+> [View full NLP course folder](./NLP_ITAI2373/)
 
 ---
 
@@ -184,7 +184,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [A03 — Backpropagation for Kids](./DeepLearning_ITAI2376/Assignments/A03-Backpropagation-for-Kids/) | Group presentation for non-technical audience |
 | [A04 — Arrival (2016) & NLP Limits](./DeepLearning_ITAI2376/Assignments/A04-Arrival-NLP-Analysis/) | Alien language as a worst-case NLP scenario |
 
-> 📁 [View full Deep Learning course folder](./DeepLearning_ITAI2376/)
+> [View full Deep Learning course folder](./DeepLearning_ITAI2376/)
 
 ---
 
@@ -199,7 +199,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [L05 — Preprocessing for GenAI](./DataScience_ITAI2377/Labs/L05-Preprocessing-for-GenAI/) | NLTK · GloVe · DistilBERT embeddings · BBC corpus · journal |
 | [L08 — Video Game Sales Prediction](./DataScience_ITAI2377/Labs/L08-Video-Game-Sales-Prediction/) | Decision Tree · data leakage fix · class imbalance · journal |
 
-> 📁 [View full Data Science course folder](./DataScience_ITAI2377/)
+> [View full Data Science course folder](./DataScience_ITAI2377/)
 
 ---
 
@@ -209,13 +209,13 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 Development notes and project presentations covering the Raspberry Pi Car 5 and Robot HAT.
 
-> 📁 [View Robotics Portfolio](./Robotics_Portfolio/README.md)
+> [View Robotics Portfolio](./Robotics_Portfolio/README.md)
 
 ### Machine Learning — ITAI 1371
 
 Coursework covering foundational machine learning concepts and applied assignments.
 
-> 📁 [View Machine Learning Portfolio](./MachineLearning_Portfolio/README.md)
+> [View Machine Learning Portfolio](./MachineLearning_Portfolio/README.md)
 
 | Assignment | Folder |
 |---|---|

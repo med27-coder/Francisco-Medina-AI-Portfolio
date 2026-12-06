@@ -2,14 +2,14 @@
 
 **Student:** Francisco Medina  
 **Instructor:** Professor Patricia McManus, M.S.  
-**Institution:** Houston Community College | Department of Computer Science  
+**Institution:** Houston City College | Department of Computer Science  
 **Course:** Deep Learning Artificial Intel-14405 ITAI-2376 | Spring 2026  
 
 ---
 
 ## About Me & My Interest in Deep Learning
 
-I am an Applied AI student at Houston Community College working toward a career in AI engineering. Deep learning gave me the vocabulary and tools to understand how modern AI actually works — not as a black box, but as a system of weights, gradients, and feedback loops I can reason about, design, and debug. From building neural networks by hand to training a diffusion model and a reinforcement learning agent, this course moved me from curious to capable.
+I am an Applied AI student at Houston City College working toward a career in AI engineering. Deep learning gave me the vocabulary and tools to understand how modern AI actually works — not as a black box, but as a system of weights, gradients, and feedback loops I can reason about, design, and debug. From building neural networks by hand to training a diffusion model and a reinforcement learning agent, this course moved me from curious to capable.
 
 ---
 

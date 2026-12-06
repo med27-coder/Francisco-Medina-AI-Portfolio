@@ -15,7 +15,7 @@ a hands‑on robotics project designed to strengthen my skills in:
 
 ---
 
-## 🚗 **Project Overview**
+## **Project Overview**
 
 This repository serves as the full development portfolio for my Raspberry Pi Car 5 build.  
 It includes:
@@ -35,7 +35,7 @@ to more advanced features such as:
 
 ---
 
-## 📁 **Purpose of This Repository**
+## **Purpose of This Repository**
 
 This GitHub repository acts as:
 

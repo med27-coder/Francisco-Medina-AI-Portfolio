@@ -1,12 +1,12 @@
 # AI Applications — ITAI 2372
 
-**Houston Community College · Prof. Sridhar Ganti · Summer 2026**
+**Houston City College · Prof. Sridhar Ganti · Summer 2026**
 
 Cross-industry study of applied AI: four in-depth case studies with original solution proposals, a group fraud-detection project, two guided module assignments, and six industry/topic reports (plus a combined master reference for the healthcare and agriculture material). All written work is fully cited (MLA 9) and delivered as formatted, professional documents.
 
 ---
 
-## 📂 Folder Guide
+## Folder Guide
 
 | Folder | Contents |
 |---|---|
@@ -17,7 +17,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 🏆 Case Studies
+## Case Studies
 
 | Case Study | Description |
 |---|---|
@@ -28,7 +28,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 👥 Projects
+## Projects
 
 | Project | Description |
 |---|---|
@@ -36,7 +36,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 📝 Guided Module Assignments
+## Guided Module Assignments
 
 | Assignment | Description |
 |---|---|
@@ -45,7 +45,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 📄 Industry Reports
+## Industry Reports
 
 | Report | Description |
 |---|---|
@@ -59,7 +59,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 🔗 Key Resources Used
+## Key Resources Used
 
 - [DeepMind — Levels of AGI framework](https://arxiv.org/abs/2311.02462)
 - [Van Giffen et al. — The Culture Clash of AI Adoption in Lean Quality Management (ISJ 2026)](https://doi.org/10.1111/isj.70006)
@@ -71,7 +71,7 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 
 ---
 
-## 🛠 Skills Demonstrated
+## Skills Demonstrated
 
 `AI case study research & analysis` · `Comparative AI policy & regulatory analysis` · `Ethical AI evaluation (bias, transparency, privacy)` · `Cross-industry AI application analysis` · `Original AI solution design` · `MLA 9 technical research writing`
 

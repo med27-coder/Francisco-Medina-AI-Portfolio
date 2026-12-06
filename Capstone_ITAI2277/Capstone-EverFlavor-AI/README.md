@@ -5,8 +5,8 @@
 **Institution:** Houston City College  
 **Team:** EverGlow — Chloe Tu, Eva Abou abou harb, Francisco Medina  
 
-> 🔗 **Repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
-> 🍳 **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)
+> **Repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
+> **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)
 
 The code lives in the team repository above (hosted by Chloe Tu). This folder links to it rather than copying it.
 
