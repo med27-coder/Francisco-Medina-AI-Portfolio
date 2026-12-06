@@ -58,6 +58,8 @@ I am an Applied AI student at Houston Community College, specializing in compute
 
 **Multi-Agent Diet & Discovery System** · Team EverGlow (Chloe Tu, Eva Abou abou harb, Francisco Medina) · Fall 2026
 
+**My role: Lead developer.** I wrote most of the code (about 92% of the commits): the safety engine, the Food Graph, the Streamlit app, the data pipeline, and the test suite. Chloe Tu created the project idea, and Chloe and Eva designed the sprites and managed and documented the process.
+
 A user describes a meal in plain language (calories left, restrictions, cuisine, driving distance). EverFlavor returns a recipe, substitutions, nutrition, and nearby stores. Every recipe is checked ingredient by ingredient against allergies, religious rules, and ethical diets. Safety decisions come from plain back-end code and never from the AI model.
 
 | Item | Details |

@@ -4,6 +4,7 @@
 **Professor:** Anna Devarakonda  
 **Institution:** Houston City College  
 **Team:** EverGlow — Chloe Tu, Eva Abou abou harb, Francisco Medina  
+**My role:** Lead developer ([details](../README.md#my-role--lead-developer))  
 
 > **Repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
 > **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)

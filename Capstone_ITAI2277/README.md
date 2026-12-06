@@ -45,6 +45,28 @@ The code lives in the team repository linked above. This folder holds the report
 
 ---
 
+## My Role — Lead Developer
+
+I was the lead developer on Team EverGlow and wrote most of the system's code: **494 of the 536 commits** (about 92%) in the [team repository](https://github.com/Chloe-Tu2/The-EverFlavor-AI), from September 9 to December 4, 2026.
+
+What I built:
+
+- **Safety engine:** the allergen and diet flags (`flags.py`), the safety gate (`safety.py`), and the recommender (`recommend.py`, with contributions from Eva)
+- **Food Graph:** the sourced graph from world regions down to every recipe (`domain/food_graph.py`)
+- **The live app:** *EverFlavor Kitchen* in Streamlit (`app/`), including the code that draws the team's pixel-art kitchens and chefs
+- **Data pipeline:** the acquisition notebook, knowledge scripts and knowledge files behind ~198,000 live recipes
+- **Testing and releases:** the full test suite and red-team checks, data audits, the changelog, and versioned releases up to v0.8.0
+
+### Team Roles
+
+| Member | Role |
+|---|---|
+| **Francisco Medina** | Lead developer: architecture, code, testing, and releases |
+| **Chloe Tu** | Project concept and idea; sprite and visual design; project management and documentation; hosts the repository |
+| **Eva Abou abou harb** | Sprite and visual design; project management and documentation |
+
+---
+
 ## Project Directory
 
 | Folder | Phase | Description |
