@@ -37,7 +37,7 @@ EverFlavor AI helps people decide what to cook, and only suggests food they can 
 | [Phase 02](../Phase-02-Data-Pipeline-and-EDA/) | Weeks 4–6 | Oct 1, 2026 | Data pipeline and exploratory analysis across recipe, nutrition, and product sources |
 | [Phase 03](../Phase-03-Trained-Models-and-Evaluation/) | Weeks 7–10 | Oct 26, 2026 | Trained models and evaluation: cuisine classifier, nutrition estimator, country of origin, food freshness |
 | [Phase 04](../Phase-04-Integrated-Prototype-MVP/) | Weeks 11–13 | Nov 16, 2026 | Working prototype: *EverFlavor Kitchen*, a live pixel-art Streamlit app with themed kitchens, a waiter guide, and a safety gate |
-| [Final](../Phase-05-Final-Report/) | — | Dec 5, 2026 | Final report and presentation: v0.8.0 beta release and v0.9.0 work, 19-slide deck, live demos |
+| [Final](../Phase-05-Final-Report/) | — | Dec 5, 2026 | Final report and presentation: v0.8.0 beta release and v0.9.0 work, [17-slide deck](../Presentation/EverFlavor_AI_Capstone_Presentation_ITAI_2277.pdf), live demos |
 
 ---
 

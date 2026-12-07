@@ -14,7 +14,7 @@
 
 > **Project repository:** [github.com/Chloe-Tu2/The-EverFlavor-AI](https://github.com/Chloe-Tu2/The-EverFlavor-AI)  
 > **Live app:** [everflavor-ai-kitchen.streamlit.app](https://everflavor-ai-kitchen.streamlit.app/)  
-> **Portfolio presentation:** [Pf_Francisco_Medina_ITAI_2277.pdf](./Presentation/Pf_Francisco_Medina_ITAI_2277.pdf)
+> **Team final presentation:** [EverFlavor_AI_Capstone_Presentation_ITAI_2277.pdf](./Presentation/EverFlavor_AI_Capstone_Presentation_ITAI_2277.pdf)
 
 ---
 
@@ -24,7 +24,7 @@ ITAI 2277 is the capstone course of the Applied AI & Robotics program. It takes 
 
 My team, **EverGlow** (Chloe Tu, Eva Abou abou harb, and me), built **EverFlavor AI**. It is a live multi-agent recipe system. A person describes a meal in plain language, and it returns a recipe they can safely eat, with nutrition and a place to buy the ingredients.
 
-The code lives in the team repository linked above. This folder holds the reports for each phase, my notes on the key topics, the resources we used, and my portfolio presentation.
+The code lives in the team repository linked above. This folder holds the reports for each phase, my notes on the key topics, the resources we used, and the team's final presentation.
 
 ---
 
@@ -78,7 +78,7 @@ What I built:
 | [Phase-05-Final-Report](./Phase-05-Final-Report/) | 05 · Final | Final report: v0.8.0 release, safety results, limits, lessons |
 | [Capstone-EverFlavor-AI](./Capstone-EverFlavor-AI/) | Full arc | The whole project on one page: start here |
 | [Notes-and-Key-Resources](./Notes-and-Key-Resources/) | Reference | Notes on the key topics and links to every resource used |
-| [Presentation](./Presentation/) | Portfolio | 5-slide employer presentation `Pf_Francisco_Medina_ITAI_2277.pdf` |
+| [Presentation](./Presentation/) | Final | The team's 17-slide final presentation (PDF and PowerPoint) |
 
 ---
 
