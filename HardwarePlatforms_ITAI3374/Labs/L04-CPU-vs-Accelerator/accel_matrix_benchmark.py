@@ -16,8 +16,8 @@ Run with the native ARM64 venv:
 import argparse, csv, os, platform, statistics, sys, time
 from datetime import datetime, timezone
 import numpy as np
-import onnxruntime as ort
-import onnxruntime_qnn as qnn
+import onnxruntime as ort  # pyright: ignore[reportMissingImports]  (ARM64 Windows build only)
+import onnxruntime_qnn as qnn  # pyright: ignore[reportMissingImports]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -42,7 +42,7 @@ def open_session(model, dev):
     return ort.InferenceSession(model, sess_options=so)
 
 def timed(fn, repeats):
-    fn()  # warm-up, untimed
+    r = fn()  # warm-up, untimed
     t = []
     for _ in range(repeats):
         s = time.perf_counter(); r = fn(); t.append(time.perf_counter() - s)

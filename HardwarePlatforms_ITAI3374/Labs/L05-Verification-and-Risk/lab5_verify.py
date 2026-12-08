@@ -2,7 +2,7 @@
 """Lab 5 independent check (Francisco Medina). Reads the synthetic CSV only, prints, writes nothing."""
 import csv, sys, statistics as st
 f = sys.argv[1] if len(sys.argv) > 1 else "Module_07_Synthetic_Applicants.csv"
-R = list(csv.DictReader(open(f, newline="", encoding="utf-8")))
+R: list[dict] = list(csv.DictReader(open(f, newline="", encoding="utf-8")))
 for r in R: r["s"] = int(r["assessment_score"]); r["e"] = int(r["experience_years"]); r["sel"] = r["model_recommendation"] == "select"
 groups = sorted({r["synthetic_group"] for r in R})
 print("1) Selection rates (recomputed)")
