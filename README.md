@@ -28,6 +28,8 @@
 ![Jupyter](https://img.shields.io/badge/tool-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/tool-Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/hardware-Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/runtime-ONNX_Runtime-005CED?style=flat&logo=onnx&logoColor=white)
+![Snapdragon NPU](https://img.shields.io/badge/hardware-CPU_%2F_GPU_%2F_NPU_benchmarking-3253DC?style=flat&logo=qualcomm&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)](./LICENSE)
 
 ---
@@ -36,7 +38,7 @@
 
 I am an Applied AI student at Houston Community College, specializing in computer vision, deep learning, and natural language processing. This portfolio documents my hands-on journey through the AI & Robotics program — from building neural networks by hand to training diffusion models, reinforcement learning agents, real-time CV systems, LLM-powered AI agents, and cross-industry AI case studies with original solution proposals. It culminates in **EverFlavor AI**, a team capstone: a live multi-agent recipe system that serves ~198,000 recipes and checks every one against the user's allergies and dietary rules in plain code.
 
-> **Note:** Houston Community College and Houston City College are the same school. The college changed its name while this portfolio was being built, so earlier course pages use Houston Community College and the newer capstone pages use Houston City College.
+> **Note:** Houston Community College and Houston City College are the same school. The college changed its name while this portfolio was being built, so earlier course pages use Houston Community College and the newer pages (the ITAI 2277 capstone and ITAI 3374) use Houston City College.
 
 ## Technical Skills
 
@@ -48,6 +50,8 @@ I am an Applied AI student at Houston Community College, specializing in compute
 - **AI Agents:** PRA loop, LangGraph StateGraph, CrewAI multi-agent workflows, Ollama (local LLM), Claude API, RAG pipelines, Zone Analytics
 - **Data Science:** Pandas, Parquet, Scikit-learn, Feature Engineering, Data Leakage Detection, multi-source data integration
 - **Apps & Deployment:** Streamlit (live deployed app), Gradio
+- **AI Hardware:** CPU, GPU and NPU benchmarking (ONNX Runtime with Qualcomm QNN), model sizing and quantization, storage and network throughput, BOM and 3-year TCO
+- **Responsible AI:** NIST AI Risk Management Framework, fairness screening, prompt-injection testing
 - **Software Quality:** pytest, Ruff, mypy, GitHub Actions CI, CodeQL, red-team testing
 - **Research & Analysis:** Industry AI case studies, MLA 9 / APA technical writing, data visualization (matplotlib)
 - **Tools:** Jupyter Notebooks, Google Colab, VS Code, Git, GitHub
@@ -204,6 +208,39 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | [L08 — Video Game Sales Prediction](./DataScience_ITAI2377/Labs/L08-Video-Game-Sales-Prediction/) | Decision Tree · data leakage fix · class imbalance · journal |
 
 > [View full Data Science course folder](./DataScience_ITAI2377/)
+
+---
+
+### On-Premises AI Hardware Platforms — ITAI 3374
+
+Every lab was measured on my own Snapdragon X Elite laptop (CPU, Adreno GPU and Hexagon NPU, 16 GB shared memory, Windows on ARM64).
+
+#### Labs
+
+| Lab | Description |
+| --- | --- |
+| [L01 — System Inventory](./HardwarePlatforms_ITAI3374/Labs/L01-System-Inventory/) | Hardware inventory · model sizing math · Ollama baseline (0.450 s warm, 100% CPU) |
+| [L02 — Reproducible Environment](./HardwarePlatforms_ITAI3374/Labs/L02-Reproducible-Environment/) | Pinned model digest and settings · classmate's result reproduced on ARM64 |
+| [L02B — Stack and Hardware Fit](./HardwarePlatforms_ITAI3374/Labs/L02B-Stack-and-Hardware-Fit/) | Full AI stack map from app to CPU, GPU and NPU |
+| [L03 — Storage and Network](./HardwarePlatforms_ITAI3374/Labs/L03-Storage-and-Network/) | Transfer-time math · NVMe benchmark · data path design rule |
+| [L04 — CPU vs Accelerator](./HardwarePlatforms_ITAI3374/Labs/L04-CPU-vs-Accelerator/) | Matrix multiply on CPU, GPU and NPU via ONNX Runtime + QNN · NPU peak 1,978 GFLOP/s |
+| [L05 — Verification and Risk](./HardwarePlatforms_ITAI3374/Labs/L05-Verification-and-Risk/) | Fairness audit · NIST AI RMF · prompt-injection test · decision: Reject |
+
+#### Assignments
+
+| Assignment | Description |
+| --- | --- |
+| [A01 — Hardware Mythbusters](./HardwarePlatforms_ITAI3374/Assignments/A01-Hardware-Mythbusters/) | "More TOPS means faster AI": busted as stated · NPU 9 to 12 times faster when conditions line up |
+| [A02 — Research Brief: Fair Benchmarking](./HardwarePlatforms_ITAI3374/Assignments/A02-Research-Brief-Fair-Benchmarking/) | MLPerf and reporting rules tested against my own measurements |
+| [A03 — Buyer Challenge: BOM and TCO](./HardwarePlatforms_ITAI3374/Assignments/A03-Buyer-Challenge-BOM-TCO/) | Three hardware tiers priced over three years · edge tier at $9,655 |
+
+#### Final Capstone
+
+| Project | Description |
+| --- | --- |
+| [Private Local Document Assistant](./HardwarePlatforms_ITAI3374/Final-Capstone-Private-Local-Document-Assistant/) | Team project with Chloe Tu · local RAG assistant on Ollama · my parts: ARM64 reproduction, accelerator study, injection checks, final assembly |
+
+> [View full Hardware Platforms course folder](./HardwarePlatforms_ITAI3374/)
 
 ---
 
