@@ -27,6 +27,15 @@ Arrival functions as a worst-case NLP scenario: a language with no shared tokens
 
 The most important insight: Louise doesn't translate, she *communicates* — testing hypotheses and adjusting in real time. Current LLMs are trained to predict, not to genuinely ground meaning. The gap between prediction and understanding is still wide open.
 
+## My Role
+
+I was one of four members of Team 2, with Yoana Cook, Rida Kashan and Richard Rodriguez. The submission does not split the work by person, so instead of claiming specific parts, this lists what the project taught me.
+
+- The assumptions built into today's NLP: language as a sequence of tokens, read left to right.
+- Open problems the film makes concrete: grounding meaning with no shared vocabulary, multimodal alignment, ambiguity, and intent (pragmatics).
+- Graphs and semantic networks as another way to represent meaning.
+- The gap between predicting the next word and understanding what it means.
+
 ## Files
 
 | File | Description |

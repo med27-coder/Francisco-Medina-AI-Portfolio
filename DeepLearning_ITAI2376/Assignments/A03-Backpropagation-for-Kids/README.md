@@ -22,6 +22,15 @@ Explain backpropagation — one of deep learning's most mathematically dense con
 
 The baking analogy was the most effective teaching tool — "sending the blame backward through layers" maps directly to the chain rule without naming it. Audiences at any level can grasp proportional responsibility.
 
+## My Role
+
+I was one of four members of Team 2, with Yoana Cook, Rida Kashan and Richard Rodriguez. The submission does not split the work by person, so instead of claiming specific parts, this lists what the project taught me.
+
+- The training loop: forward pass, measure the error, send it backward through the layers, adjust each weight a little, repeat.
+- Backpropagation assigns each connection its share of the error, which is the chain rule without the math.
+- Why small, steady weight updates beat large jumps.
+- Teaching a dense topic to a non-technical audience without losing accuracy.
+
 ## Files
 
 | File | Description |

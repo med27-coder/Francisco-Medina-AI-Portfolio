@@ -42,3 +42,23 @@ This GitHub repository acts as:
 - **A technical archive** of my robotics work
 - **A reference** for future embedded AI and robotics projects
 - **A showcase** of my growing skills in robotics engineering, embedded systems, and applied AI
+
+---
+
+## **My Role**
+
+The three presentations were made with my classmate Michael Garcia. They do not split the work by person, so instead of claiming specific parts, this lists what the project taught me:
+
+- **The Raspberry Pi 5 as a robot's brain:** its quad-core ARM CPU, memory, storage, and the 40-pin GPIO header that connects it to hardware.
+- **The Robot HAT:** how one expansion board drives DC motors and steering servos with PWM, reads sensors over I2C, SPI and UART, and powers the Pi from one battery.
+- **The sense, plan, act loop:** sensors feed perception, perception feeds planning, and planning sends commands to the motors.
+- **Perception from sensors:** ultrasonic distance from echo timing, line sensors for left, center or right, and camera vision with OpenCV, all turned into numbers the robot can act on.
+- **Planning and control:** rule-based decisions (stop or turn when an obstacle is closer than a set distance) and finite state machines, within the limits of battery life, sensor accuracy and onboard compute.
+
+## **Files**
+
+| File | Description |
+| --- | --- |
+| [`RaspberryPiCar5-FM.pptx`](./RaspberryPiCar5-FM.pptx) | The Raspberry Pi 5: specifications, board layout, performance and connectivity |
+| [`Robot_HAT_FM_MG.pptx`](./Robot_HAT_FM_MG.pptx) | The Robot HAT expansion board: features, how it works with the Pi 5, applications |
+| [`Picar Robot 5, understanding the journey.pptx`](./Picar%20Robot%205,%20understanding%20the%20journey.pptx) | The PiCar robot's design: goals, system architecture, perception, planning and control |

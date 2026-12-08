@@ -22,6 +22,15 @@ Present Generative Adversarial Networks (GANs) to the class as part of the Neura
 
 Compared GANs to CNNs, RNNs, and Transformers — all share layered architecture and backpropagation, but GANs are unique in their dual-network adversarial training. Main limitations: training instability and mode collapse (the Generator finding one output that consistently fools the Discriminator instead of learning diversity).
 
+## My Role
+
+I was one of four members of Team 2, with Yoana Cook, Rida Kashan and Richard Rodriguez. The submission does not split the work by person, so instead of claiming specific parts, this lists what the project taught me.
+
+- How a GAN works: a generator learns to make fakes from noise only through the discriminator's feedback, never from the real data directly.
+- Why GAN training is hard: instability and mode collapse.
+- Where GANs sit among CNNs, RNNs and Transformers: the same layers and backpropagation, but two networks trained against each other.
+- Explaining a technical idea to a class with an analogy (the mimic octopus).
+
 ## Files
 
 | File | Description |

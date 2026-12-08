@@ -25,6 +25,14 @@ Research paper analyzing both platforms across five key dimensions: background a
 
 Neither platform is universally better — the choice depends entirely on the use case. HuggingFace is the right choice when customization, privacy, or cost control matter. GPT-4 API wins when speed to deployment and raw performance are the priority. The open-source vs. closed-source tradeoff in AI mirrors the same debate in software more broadly.
 
+## My Role
+
+I was one of four members of Team 2, with Yoana Cook, Rida Kashan and Richard Rodriguez. The submission does not split the work by person, so instead of claiming specific parts, this lists what the project taught me.
+
+- How open-source models (download the weights, fine-tune, run on premises) differ from a closed cloud API (pay per token, data leaves your servers).
+- Comparing platforms on the dimensions that drive a real deployment decision: access, customization, privacy, cost and ease of use.
+- Matching the platform to the use case, with healthcare and financial services as examples.
+
 ## Files
 
 | File | Description |

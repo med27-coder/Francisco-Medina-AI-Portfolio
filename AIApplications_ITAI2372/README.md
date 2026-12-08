@@ -34,6 +34,15 @@ Cross-industry study of applied AI: four in-depth case studies with original sol
 | --- | --- |
 | [PayPal Fraud Detection (Group Anubis)](./Projects/A04_Anubis_Francisco_Medina_ITAI2372.docx) | Group case study on PayPal's AI fraud detection pipeline: deep learning ensembles, graph neural networks for fraud-ring detection, behavioral biometrics · 9 references |
 
+### My Role in Group Anubis
+
+The PayPal case study was a group project. The submission does not split the work by person, so instead of claiming specific parts, this lists what the project taught me:
+
+- How a real-time fraud pipeline is built: feature extraction from hundreds of risk signals, ensemble scoring, then approve, verify or block, in under 300 ms.
+- Why ensembles of different models reduce blind spots, and how graph neural networks find fraud rings through shared devices, addresses and accounts.
+- Behavioral biometrics and device fingerprints as signals that are hard for a fraudster to copy.
+- How confirmed fraud cases feed back into retraining so the models keep up with new fraud patterns.
+
 ---
 
 ## Guided Module Assignments
