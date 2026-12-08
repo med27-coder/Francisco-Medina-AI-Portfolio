@@ -1,7 +1,9 @@
 """Lab 3 extra: how fast does the capstone model file come off the SSD?
 Reads siglip2_image.onnx (372 MB) three times in 1 MB blocks and reports MB/s.
 Read only. Nothing is written or changed."""
-import os, time
+import os
+import time
+
 MODEL = "siglip2_image.onnx"  # path to the model file
 size_mb = os.path.getsize(MODEL) / 1024 / 1024
 print(f"Model file: {os.path.basename(MODEL)}  {size_mb:.1f} MB")

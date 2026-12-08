@@ -13,8 +13,15 @@ Read only except for the output CSV. No driver or system changes, "burst" not us
 Run with the native ARM64 venv:
   python accel_matrix_benchmark.py --sizes 512,1024,1536 --repeats 5 --out lab4_accel.csv
 """
-import argparse, csv, os, platform, statistics, sys, time
-from datetime import datetime, timezone
+import argparse
+import csv
+import os
+import platform
+import statistics
+import sys
+import time
+from datetime import UTC, datetime
+
 import numpy as np
 import onnxruntime as ort  # pyright: ignore[reportMissingImports]  (ARM64 Windows build only)
 import onnxruntime_qnn as qnn  # pyright: ignore[reportMissingImports]
@@ -63,14 +70,14 @@ def main():
         model = os.path.join(HERE, "models", f"matmul_{n}.onnx")
         for name in ("cpu_numpy_fp64", "cpu_numpy_fp32", "cpu_onnx_fp32", "gpu_adreno_fp32", "npu_hexagon_fp16"):
             s = None
-            if name == "cpu_numpy_fp64": fn = lambda: L @ R
-            elif name == "cpu_numpy_fp32": fn = lambda: L32 @ R32
+            if name == "cpu_numpy_fp64": fn = lambda L=L, R=R: L @ R
+            elif name == "cpu_numpy_fp32": fn = lambda L32=L32, R32=R32: L32 @ R32
             else:
                 try:
                     s = open_session(model, name)
-                except Exception as e:
+                except Exception as e:  # noqa: BLE001  any failure to open a device means that device is skipped
                     print(f"  {name}: skipped ({type(e).__name__}: {str(e)[:120]})"); continue
-                fn = lambda s=s: s.run(None, {"A": L32, "B": R32})[0]
+                fn = lambda s=s, L32=L32, R32=R32: s.run(None, {"A": L32, "B": R32})[0]
             t, r = timed(fn, a.repeats)
             err = float(np.max(np.abs(r.astype(np.float64) - ref)) / np.max(np.abs(ref)))
             med = statistics.median(t)
@@ -82,7 +89,7 @@ def main():
             rows.append(row)
             print(f"  {name:18} median {med:.6f} s  {row['median_gflops']:8.1f} GFLOP/s  error {err:.1e}", flush=True)
             del s
-    meta = {"generated_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    meta = {"generated_at_utc": datetime.now(UTC).isoformat(timespec="seconds"),
             "python": platform.python_version() + (" ARM64" if "ARM64" in sys.version else " other"),
             "numpy": np.__version__, "onnxruntime": ort.__version__, "platform": platform.platform()}
     with open(a.out, "w", newline="", encoding="utf-8") as f:
